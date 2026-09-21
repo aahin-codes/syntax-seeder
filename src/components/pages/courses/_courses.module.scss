@@ -1,0 +1,111 @@
+.course {
+    .courseHero {
+        // background: #26215C;
+
+        // min-height: 100dvh;
+        // position: relative;
+        padding: 30px 20px;
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+        .wrapper {
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid #becfdbb3;
+            
+            
+            span {
+                display: inline-flex;
+                align-items: center;
+                gap: 5px;
+                color: #71A9D5;
+                border: 1px solid #BECFDB;
+                padding: 6px;
+                border-radius: 50px;
+                font-size: 12px;
+                background-color: #becfdb4d;
+            }
+            h1{
+                font-size: 30px;
+                margin: 10px 0px;
+            }
+            >p{
+            color: #62748e;
+            }
+            .searchContainer{
+                
+            }
+        }
+
+    }
+}
+
+.coursesList {
+    padding: 12px 28px 0;
+    margin: 20px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+// .bottomBanner {
+//     background: #EEEDFE;
+//     border: 0.5px solid #CECBF6;
+//     border-radius: 12px;
+//     padding: 20px 24px;
+//     display: flex;
+//     align-items: center;
+//     justify-content: space-between;
+//     gap: 16px;
+//     margin: 0 28px 28px;
+
+//     >.bbLeft {
+//         .bbLeftLabel {
+//             font-size: 10px;
+//             font-weight: 500;
+//             color: #534AB7;
+//             letter-spacing: 1px;
+//             text-transform: uppercase;
+//             margin-bottom: 5px;
+//         }
+
+//         >h3 {
+//             font-size: 15px;
+//             font-weight: 500;
+//             color: #26215C;
+//             margin-bottom: 3px;
+//         }
+
+//         >p {
+//             font-size: 12px;
+//             color: #3C3489;
+//             line-height: 1.5;
+//             max-width: 300px;
+//         }
+//     }
+
+//     >.bbBtnContainer {
+//         display: flex;
+//         flex-direction: column;
+//         gap: 6px;
+//         flex-shrink: 0;
+
+//         button {
+//             display: inline-flex;
+//             align-items: center;
+//             gap: 4px;
+//             padding: 8px 16px;
+//             font-size: 14px;
+//             background: transparent;
+//             color: #0b0b0b;
+//             border: 0.5px solid hsl(from #0b0b0b h s l / 20%);
+//             border-radius: 8px;
+//             cursor: pointer;
+
+//             >.icon{
+//                 width: 14px;
+//                 height: 14px;
+//             }
+//         }
+//     }
+// }

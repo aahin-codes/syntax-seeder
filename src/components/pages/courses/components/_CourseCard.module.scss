@@ -1,0 +1,245 @@
+.courseCard {
+    background: #ffffff;
+    border: 0.5px solid hsl(from #0b0b0b h s l / 10%);
+    border-radius: 11px;
+    overflow: hidden;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+
+    .ccHead {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 14px;
+        border-bottom: 0.5px solid hsl(from #0b0b0b h s l / 10%);
+
+        .ccLeft {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+
+            .ccIcon {
+                width: 34px;
+                height: 34px;
+                border-radius: 8px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 16px;
+                flex-shrink: 0;
+            }
+
+            .ccName {
+                font-size: 13px;
+                font-weight: 500;
+                color: #0b0b0b;
+            }
+
+            .ccDesc {
+                font-size: 10px;
+                color: #898781;
+                margin-top: 1px;
+            }
+        }
+
+        .ccRight {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+
+            .badge {
+                font-size: 10px;
+                padding: 2px 7px;
+                border-radius: 4px;
+                font-weight: 500;
+                background: #E1F5EE;
+                color: #0F6E56;
+
+                &.badgeNew {
+                    background: #EF9F27;
+                    color: #fff;
+                }
+
+                &.badgeType {
+                    background: #fcfcfb;
+                    border: 0.5px solid hsl(from #0b0b0b h s l / 10%);
+                    color: #898781;
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 4px;
+
+                    .icon {
+                        width: 10px;
+                        height: 10px;
+                    }
+                }
+
+                &.badgeModule {
+                    background: #EEEDFE;
+                    color: #3C3489;
+                }
+
+            }
+        }
+    }
+
+    .modulesRow {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        .mCell {
+
+            padding: 12px 14px;
+            border-right: 0.5px solid var(--border);
+
+            >.mBadge {
+                background: #E1F5EE;
+                color: #0F6E56;
+                display: inline-flex;
+                align-items: center;
+                gap: 3px;
+                font-size: 10px;
+                font-weight: 500;
+                padding: 2px 7px;
+                border-radius: 4px;
+                margin-bottom: 7px;
+
+                &.i {
+                    background: #FAEEDA;
+                    color: #633806;
+                }
+
+                &.a {
+                    background: #EEEDFE;
+                    color: #3C3489;
+                }
+            }
+
+            >.mName {
+                font-size: 12px;
+                font-weight: 500;
+                color: #0b0b0b;
+                margin-bottom: 5px;
+            }
+
+            >.mStats {
+                display: flex;
+                flex-direction: column;
+                gap: 2px;
+                margin-bottom: 6px;
+
+                >.mStat {
+                    font-size: 10px;
+                    color: #898781;
+                    display: flex;
+                    align-items: center;
+                    gap: 3px;
+                    font-size: 11px;
+
+                    >.icon {
+                        width: 10px;
+                        height: 10px;
+                    }
+                }
+            }
+
+            >.mlMini {
+                display: flex;
+                flex-direction: column;
+                gap: 3px;
+                margin-bottom: 6px;
+
+                >.mlRow {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    font-size: 10px;
+                    padding: 3px 6px;
+                    border-radius: 4px;
+                    background: #fcfcfb;
+                    border: 0.5px solid hsl(from #0b0b0b h s l / 10%);
+                    color: #898781;
+
+                    >.mlTier {
+                        background: #E1F5EE;
+                        color: #0F6E56;
+                        font-size: 9px;
+                        padding: 1px 5px;
+                        border-radius: 3px;
+                        font-weight: 500;
+
+                        >.icon {
+                            height: 10px;
+                            width: 10px;
+                        }
+
+                        &.free {
+                            display: inline-flex;
+                            align-items: center;
+                            gap: 2px;
+                            background: #EEEDFE;
+                            color: #3C3489;
+                            font-size: 9px;
+                            padding: 1px 5px;
+                            border-radius: 3px;
+                            font-weight: 500;
+                        }
+
+                        &.pro {
+                            display: inline-flex;
+                            align-items: center;
+                            gap: 2px;
+                            background: #FAEEDA;
+                            color: #633806;
+                            font-size: 9px;
+                            padding: 1px 5px;
+                            border-radius: 3px;
+                            font-weight: 500;
+                        }
+                    }
+
+                }
+            }
+
+            >.mCta {
+                display: inline-flex;
+                // align-items: center;
+                // gap: 3px;
+                font-size: 10px;
+                color: #1D9E75;
+                font-weight: 500;
+                cursor: pointer;
+
+                a{
+                    text-decoration: none;
+                    display: inline-flex;
+                align-items: center;
+                gap: 3px;
+                }
+                .icon{
+                    width: 10px;
+                    height: 10px;
+                }
+
+                &.free {
+
+                    color: #534AB7;
+                    background: #EEEDFE;
+                    border: 0.5px solid #CECBF6;
+                    border-radius: 4px;
+                    padding: 3px 8px;
+                }
+
+                &.pro {
+                    color: #898781;
+                    background: #fcfcfb;
+                    border: 0.5px solid hsl(from #0b0b0b h s l / 10%);
+                    border-radius: 4px;
+                    padding: 3px 8px;
+                }
+            }
+        }
+    }
+
+}

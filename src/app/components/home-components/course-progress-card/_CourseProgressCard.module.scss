@@ -1,0 +1,62 @@
+.course-card {
+    border: 1px solid var(--nc-1);
+    border-radius: 20px;
+    // overflow: hidden;
+    padding: 10px 15px;
+
+    >div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .icon-wrapper {
+            flex-shrink: 0;
+            width: 100%;
+            background-color: var(--pc-1);
+            height: 40px;
+            width: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .svg {
+                height: 20px;
+                color: var(--primary-color);
+            }
+        }
+
+        .content-wrapper {
+            width: 100%;
+            flex: 1;
+
+            >div {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                margin-bottom: 5px;
+
+                .left {
+                    h3 {
+                        font-size: 16px;
+                    }
+
+                    small {
+                        font-size: 12px;
+                    }
+                }
+
+                .right {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                }
+            }
+        }
+
+        button {
+            border-radius: 20px;
+            font-size: 12px;
+        }
+    }
+}

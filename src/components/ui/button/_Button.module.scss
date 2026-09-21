@@ -1,0 +1,52 @@
+@use "../../../styles/scss/mixin" as *;
+.btn{
+    // color:var;
+    border: none;
+    border-radius: 2px;
+    background-color: var(--primary-color);
+    color: var(--info-color-1);
+    padding: 4px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+
+    > .svg{
+        height: 16px;
+    }
+    
+
+    &.light{
+        background-color: var(--pc-1);
+        color: var(--primary-color);
+
+        &:hover{
+            background-color: var(--pc-2);
+        }
+    }
+
+    &.success{
+        background-color: var(--success-color);
+    }
+    &.success-light{
+        background-color: var(--sc-1);
+        color: var(--success-color);
+    }
+    &.warn{
+        background-color: var(--warning-color);
+    }
+    &.warn-light{
+        background-color: var(--wc-1);
+        color: var(--warning-color);
+    }
+    &.danger{
+        background-color: var(--danger-color);
+    }
+    &.danger-light{
+        background-color: var(--wc-1);
+        color: var(--danger-color);
+    }
+}

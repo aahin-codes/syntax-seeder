@@ -1,0 +1,6 @@
+
+
+@function alpha-color($var, $opcaity){
+    
+    @return rgb(var(#{$var}) / #{$opcaity})
+}

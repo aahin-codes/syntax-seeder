@@ -1,0 +1,7 @@
+@import "../styles/scss/_base.scss";
+@import "../styles/scss/_variables.scss";
+
+body{
+    color: var(--text-color);
+    font-family: var(--font-sans-stack);
+}
